@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none" role="img" aria-label="ReconToolkit Pro Reconnaissance Workflow Preview">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1322"/>
+    </linearGradient>
+    <pattern id="grid2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bgGrad2)"/>
+  <rect width="640" height="360" fill="url(#grid2)"/>
+  <!-- Console Frame -->
+  <rect x="28" y="24" width="584" height="312" rx="10" fill="#0D1322" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="28" y="24" width="584" height="36" rx="10" fill="#131C31"/>
+  <circle cx="50" cy="42" r="5" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="68" cy="42" r="5" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="86" cy="42" r="5" fill="#10B981" fill-opacity="0.8"/>
+  <text x="112" y="46" fill="#94A3B8" font-family="monospace" font-size="12">recontoolkit-pro // surface-mapper.sh</text>
+  <rect x="488" y="32" width="106" height="20" rx="4" fill="#06B6D4" fill-opacity="0.15" stroke="#06B6D4" stroke-width="1"/>
+  <text x="498" y="46" fill="#06B6D4" font-family="monospace" font-size="10" font-weight="bold">RECON MODULE</text>
+
+  <!-- Central Target Scope Node -->
+  <rect x="52" y="84" width="240" height="224" rx="8" fill="#070B14" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="68" y="110" fill="#10B981" font-family="monospace" font-size="11" font-weight="bold">$ ./recon.sh --scope target.lab</text>
+  <text x="68" y="136" fill="#94A3B8" font-family="monospace" font-size="11">[+] DNS Records (A, AAAA, TXT)</text>
+  <text x="68" y="160" fill="#94A3B8" font-family="monospace" font-size="11">[+] Subdomain Enumeration</text>
+  <text x="68" y="184" fill="#06B6D4" font-family="monospace" font-size="11">[+] HTTP Security Headers:</text>
+  <text x="80" y="206" fill="#10B981" font-family="monospace" font-size="10">Strict-Transport-Security: OK</text>
+  <text x="80" y="226" fill="#F59E0B" font-family="monospace" font-size="10">Content-Security-Policy: WARN</text>
+  <text x="80" y="246" fill="#10B981" font-family="monospace" font-size="10">X-Content-Type-Options: OK</text>
+  <text x="68" y="280" fill="#64748B" font-family="monospace" font-size="10">Output: report_manifest.json</text>
+
+  <!-- Right Side Modules -->
+  <rect x="316" y="84" width="272" height="66" rx="8" fill="#131C31" stroke="#10B981" stroke-width="1.2"/>
+  <text x="334" y="108" fill="#10B981" font-family="monospace" font-size="11" font-weight="bold">DNS &amp; SUBDOMAIN ENUM</text>
+  <text x="334" y="130" fill="#94A3B8" font-family="monospace" font-size="11">Passive resolution &amp; scope validation</text>
+
+  <rect x="316" y="163" width="272" height="66" rx="8" fill="#131C31" stroke="#06B6D4" stroke-width="1.2"/>
+  <text x="334" y="187" fill="#06B6D4" font-family="monospace" font-size="11" font-weight="bold">HTTP/TLS HEADER AUDIT</text>
+  <text x="334" y="209" fill="#94A3B8" font-family="monospace" font-size="11">Response header &amp; TLS cipher check</text>
+
+  <rect x="316" y="242" width="272" height="66" rx="8" fill="#131C31" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="334" y="266" fill="#F8FAFC" font-family="monospace" font-size="11" font-weight="bold">ARTIFACT EXPORT</text>
+  <text x="334" y="288" fill="#94A3B8" font-family="monospace" font-size="11">Clean Markdown &amp; JSON summaries</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none" role="img" aria-label="AI Security Copilot Architecture Preview">
+  <defs>
+    <linearGradient id="bgGrad1" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="grid1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bgGrad1)"/>
+  <rect width="640" height="360" fill="url(#grid1)"/>
+  <!-- Window Header -->
+  <rect x="28" y="24" width="584" height="312" rx="10" fill="#0D1322" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="28" y="24" width="584" height="36" rx="10" fill="#131C31"/>
+  <circle cx="50" cy="42" r="5" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="68" cy="42" r="5" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="86" cy="42" r="5" fill="#10B981" fill-opacity="0.8"/>
+  <text x="112" y="46" fill="#94A3B8" font-family="monospace" font-size="12">ai-security-copilot // triage-pipeline.py</text>
+  <rect x="498" y="32" width="96" height="20" rx="4" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-width="1"/>
+  <text x="512" y="46" fill="#10B981" font-family="monospace" font-size="10" font-weight="bold">CONCEPT LAB</text>
+
+  <!-- Left Node: Log & Alert Ingestion -->
+  <rect x="52" y="86" width="148" height="220" rx="8" fill="#131C31" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="68" y="112" fill="#06B6D4" font-family="monospace" font-size="11" font-weight="bold">01. INGESTION</text>
+  <rect x="68" y="126" width="116" height="36" rx="5" fill="#070B14" stroke="#1E293B"/>
+  <text x="78" y="148" fill="#F8FAFC" font-family="monospace" font-size="11">Syslog / Auth</text>
+  <rect x="68" y="174" width="116" height="36" rx="5" fill="#070B14" stroke="#1E293B"/>
+  <text x="78" y="196" fill="#F8FAFC" font-family="monospace" font-size="11">HTTP Access</text>
+  <rect x="68" y="222" width="116" height="36" rx="5" fill="#070B14" stroke="#1E293B"/>
+  <text x="78" y="244" fill="#F8FAFC" font-family="monospace" font-size="11">Scan Findings</text>
+  <text x="68" y="284" fill="#64748B" font-family="monospace" font-size="10">Parser: Normalized JSON</text>
+
+  <!-- Connector Arrows -->
+  <path d="M200 196 H244" stroke="url(#accent1)" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="222" cy="196" r="3.5" fill="#10B981"/>
+
+  <!-- Center Node: Analysis Engine -->
+  <rect x="244" y="86" width="156" height="220" rx="8" fill="#131C31" stroke="#10B981" stroke-width="1.5"/>
+  <text x="260" y="112" fill="#10B981" font-family="monospace" font-size="11" font-weight="bold">02. TRIAGE ENGINE</text>
+  <circle cx="322" cy="176" r="36" fill="#10B981" fill-opacity="0.1" stroke="url(#accent1)" stroke-width="2"/>
+  <path d="M310 176L318 184L336 166" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="262" y="236" fill="#F8FAFC" font-family="monospace" font-size="11">Pattern Matching</text>
+  <text x="262" y="256" fill="#94A3B8" font-family="monospace" font-size="10">+ OWASP Mapping</text>
+  <text x="262" y="276" fill="#94A3B8" font-family="monospace" font-size="10">+ Severity Heuristics</text>
+
+  <!-- Connector Arrows -->
+  <path d="M400 196 H444" stroke="url(#accent1)" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="422" cy="196" r="3.5" fill="#06B6D4"/>
+
+  <!-- Right Node: Remediation Output -->
+  <rect x="444" y="86" width="144" height="220" rx="8" fill="#131C31" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="460" y="112" fill="#06B6D4" font-family="monospace" font-size="11" font-weight="bold">03. DEFENSE BRIEF</text>
+  <rect x="458" y="128" width="116" height="68" rx="5" fill="#070B14" stroke="#1E293B"/>
+  <text x="468" y="148" fill="#10B981" font-family="monospace" font-size="10">[+] Mitigation Brief</text>
+  <rect x="468" y="158" width="88" height="6" rx="3" fill="#334155"/>
+  <rect x="468" y="170" width="68" height="6" rx="3" fill="#1E293B"/>
+  <rect x="458" y="210" width="116" height="72" rx="5" fill="#070B14" stroke="#1E293B"/>
+  <text x="468" y="230" fill="#06B6D4" font-family="monospace" font-size="10">[i] Rule Suggestion</text>
+  <rect x="468" y="242" width="92" height="6" rx="3" fill="#334155"/>
+  <rect x="468" y="254" width="76" height="6" rx="3" fill="#1E293B"/>
+</svg>
